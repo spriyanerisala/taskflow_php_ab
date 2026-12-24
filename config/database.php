@@ -1,12 +1,12 @@
 
 <?php
 
-$host = "gateway01.ap-northeast-1.prod.aws.tidbcloud.com";
-$port = 4000;
-$dbname = "taskflow_db";
+$host = getenv('DB_HOST');
+$port = getenv('DB_PORT');
+$dbname = getenv('DB_NAME');
 
-$username = "PPPytsrqx567w9h.root";
-$password = "J5BiFsKF7ejJq3Ke";
+$username =getenv('DB_USER');
+$password = getenv('DB_PASS');
 
 $caPath = dirname(__DIR__) . "/certs/ca.pem";
 
